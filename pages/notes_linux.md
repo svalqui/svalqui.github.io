@@ -1983,6 +1983,17 @@ DEBIAN_FRONTEND=noninteractive apt-get install -y python3-dev git sysstat \
 net-tools nmap openssh-server keepassxc fail2ban smartmontools cifs-utils \
 nfs-common icedtea-netx
 ```
+vpn 
+```
+sudo apt update
+sudo apt install openconnect pipx
+pipx ensurepath
+
+pipx install "openconnect-sso[full]"
+
+openconnect-sso --help
+openconnect-sso --server "YOUR-VPN-PORTAL" --user "YOUR-USERNAME"
+```
 vpn Cisco
 ```
 chmod 755 Downloads/anyconnect-linux64-4.8.03052-core-vpn-webdeploy-k9.sh 
