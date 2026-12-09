@@ -1984,15 +1984,11 @@ net-tools nmap openssh-server keepassxc fail2ban smartmontools cifs-utils \
 nfs-common icedtea-netx
 ```
 vpn 
+https://github.com/yuezk/GlobalProtect-openconnect
 ```
-sudo apt update
-sudo apt install openconnect pipx
-pipx ensurepath
-
-pipx install "openconnect-sso[full]"
-
-openconnect-sso --help
-openconnect-sso --server "YOUR-VPN-PORTAL" --user "YOUR-USERNAME"
+sudo add-apt-repository ppa:yuezk/globalprotect-openconnect
+sudo apt-get update
+sudo apt-get install globalprotect-openconnect
 ```
 vpn Cisco
 ```
