@@ -340,7 +340,7 @@ List the longest logs
 ```
 ls -l -S /var/log/ | sort -k5 -n
 ```
-Truncated long logs
+Truncate (clear, empty) long logs
 ```
 truncate -s0 biglog.log
 ```
